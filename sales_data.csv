@@ -6,7 +6,7 @@ OrderID,Date,Product,Category,Quantity,UnitPrice,TotalSales
 1004,2023-01-01,Tablet,Electronics,3,500,1500
 1005,2023-01-01,Tablet,Electronics,3,500,1500
 1006,2023-01-01,Monitor,Electronics,4,300,1200
-1007,2023-01-01,Tablet,Electronics,2,500,1000
+1007,2023-01-01,Tablet, Electronics,2,500,1000
 1008,2023-01-01,Monitor,Electronics,2,300,600
 1009,2023-01-01,Headphones,Accessories,2,150,300
 1010,2023-01-01,Keyboard,Accessories,2,100,200
