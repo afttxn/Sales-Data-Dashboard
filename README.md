@@ -1,4 +1,4 @@
-# 🧾 Beginner Friendly Sales Data Analysis Project (Python)
+# 🧾 Sales Data Dashboard
 
 ## 📌 Project Overview
 This project is beginner-friendly data analysis project using **Python** & **Pandas**. The goal was to analyze a small sales dataset, clean it, perform basic data analysis. and visualize trends.
